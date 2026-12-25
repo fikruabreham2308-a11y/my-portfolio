@@ -18,7 +18,7 @@ const projects = [
   {
     number: "01",
     title: "Furniture Studio",
-    image: "/images/project/furniture-studio.png",
+    image: "/images/project/furniture-studio2.jpg",
     category: "MULTI-VENDOR E-COMMERCE MARKETPLACE",
 
     problem:
@@ -32,7 +32,7 @@ const projects = [
 
     technologies: ["React", "TypeScript", "Firebase", "CSS"],
 
-    liveUrl: "",
+    liveUrl: "https://furniture-studio-6ca20.web.app",
     githubUrl:
       "https://github.com/fikruabreham2308-a11y/furniture-studio.git",
 
